@@ -12,9 +12,9 @@
     "test:report": "cypress run && node reporter.js"
   },
   "devDependencies": {
-    "@badeball/cypress-cucumber-preprocessor": "^20.1.2",
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.1",
     "@bahmutov/cypress-esbuild-preprocessor": "^2.2.2",
-    "cypress": "^13.10.0",
+    "cypress": "^15.21.2",
     "esbuild": "^0.20.2",
     "multiple-cucumber-html-reporter": "^3.10.0"
   },
